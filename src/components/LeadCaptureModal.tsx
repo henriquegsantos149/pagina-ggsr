@@ -1,3 +1,4 @@
+import WaitingListStartOptions from './WaitingListStartOptions';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send, Loader2, Check, ChevronDown } from 'lucide-react';
 import { useState } from 'react';
@@ -104,6 +105,7 @@ export default function LeadCaptureModal({ isOpen, onClose, checkoutUrl, isWaiti
         const apiUrl = import.meta.env.BASE_URL + 'api/subscribe';
         
         fetch(apiUrl, {
+          keepalive: true,
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -175,16 +177,7 @@ export default function LeadCaptureModal({ isOpen, onClose, checkoutUrl, isWaiti
                 <h3 className="text-2xl md:text-3xl font-bold text-white uppercase tracking-tight font-primary">
                   Inscrição Confirmada!
                 </h3>
-                <p className="text-[var(--color-brand-light)]/70 font-secondary max-w-sm mx-auto leading-relaxed">
-                  Ficamos muito felizes pelo seu interesse em se especializar conosco! Nossa equipe entrará em contato com você em breve.
-                </p>
-
-                <button
-                  onClick={onClose}
-                  className="shape-leaf w-full bg-brand-gradient text-[var(--color-brand-dark)] font-bold py-4 rounded-xl uppercase tracking-widest hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer font-primary mt-4"
-                >
-                  Fechar
-                </button>
+                <WaitingListStartOptions />
               </div>
             ) : (
               <div className="relative z-10">

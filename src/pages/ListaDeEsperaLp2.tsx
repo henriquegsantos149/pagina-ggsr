@@ -1,3 +1,4 @@
+import WaitingListStartOptions from '../components/WaitingListStartOptions';
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
@@ -350,6 +351,7 @@ export default function ListaDeEsperaLp2() {
 
       const apiUrl = import.meta.env.BASE_URL + 'api/subscribe';
       fetch(apiUrl, {
+        keepalive: true,
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -1122,15 +1124,7 @@ export default function ListaDeEsperaLp2() {
                   <h3 className="text-2xl md:text-3xl font-bold text-white uppercase tracking-tight font-primary">
                     Inscrição Confirmada!
                   </h3>
-                  <p className="text-[#F2F2F2]/75 text-sm md:text-base max-w-sm mx-auto leading-relaxed">
-                    Ficamos muito felizes pelo seu interesse na Pós GGSR! Nossa equipe entrará em contato com você via WhatsApp com a melhor oferta.
-                  </p>
-                  <button
-                    onClick={closeModal}
-                    className="w-full py-4 rounded-xl font-bold uppercase tracking-widest text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer mt-4"
-                  >
-                    Fechar
-                  </button>
+                  <WaitingListStartOptions />
                 </div>
               ) : (
                 <div>
