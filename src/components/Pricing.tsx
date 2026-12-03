@@ -78,14 +78,9 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
                 </h4>
                 
                 <div className="mb-6">
-                  <span className="text-lg md:text-xl font-bold font-primary text-[var(--color-brand-dark)]/80 block mb-1">
-                    12x de
-                  </span>
-                  <span className="text-5xl md:text-6xl font-black font-impact tracking-wider text-brand-gradient">
-                    R$ 797,00
-                  </span>
+                  <span className="text-2xl md:text-3xl font-bold font-primary text-[var(--color-brand-dark)]">18x de R$ 575,72</span>
                   <span className="text-[var(--color-brand-dark)]/60 text-sm block mt-2 font-secondary">
-                    ou R$ 7.970,00 à vista
+                    à vista R$ 7.970,00
                   </span>
                 </div>
 

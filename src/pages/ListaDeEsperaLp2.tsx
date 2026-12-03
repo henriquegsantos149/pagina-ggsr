@@ -1138,9 +1138,6 @@ export default function ListaDeEsperaLp2() {
                     <h3 className="text-xl md:text-2xl font-bold text-white uppercase tracking-tight">
                       Preencha suas informações
                     </h3>
-                    <p className="text-xs md:text-sm text-yellow-400 mt-1 font-medium">
-                      Garanta desconto exclusivo para a próxima turma
-                    </p>
                   </div>
 
                   <form onSubmit={handleFormSubmit} className="space-y-4">

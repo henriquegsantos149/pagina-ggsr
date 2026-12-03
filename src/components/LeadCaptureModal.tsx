@@ -181,14 +181,10 @@ export default function LeadCaptureModal({ isOpen, onClose, checkoutUrl, isWaiti
               </div>
             ) : (
               <div className="relative z-10">
-                <h3 className="text-xl md:text-2xl font-bold mb-2 font-primary text-white uppercase tracking-tight text-center">
+                <h3 className={`text-xl md:text-2xl font-bold font-primary text-white uppercase tracking-tight text-center ${isWaitingList ? 'mb-6 md:mb-8' : 'mb-2'}`}>
                   {isWaitingList ? 'Preencha suas informações' : 'Falta pouco!'}
                 </h3>
-                {isWaitingList ? (
-                  <p className="text-yellow-400 mb-8 font-primary font-medium text-sm md:text-base text-center">
-                    Garanta desconto exclusivo para a próxima turma
-                  </p>
-                ) : (
+                {!isWaitingList && (
                   <p className="text-[var(--color-brand-light)]/60 mb-8 font-secondary text-sm md:text-base text-center">
                     Preencha os dados abaixo para continuar sua inscrição na Pós GGSR.
                   </p>
