@@ -129,13 +129,13 @@ export default function Faculty() {
 
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide leading-tight">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide leading-tight">
             Conheça alguns de{" "}
             <span className="inline-block bg-brand-gradient text-[var(--color-brand-dark)] px-4 py-1.5 mt-2 mb-1 shape-leaf transform -skew-x-6 font-extrabold shadow-md">
               <span className="inline-block transform skew-x-6 tracking-wider">Nossos Professores</span>
             </span>
           </h2>
-          <p className="text-[var(--color-brand-light)]/70 max-w-2xl mx-auto font-secondary mt-6 text-base md:text-lg">
+          <p className="text-[var(--color-brand-light)]/70 max-w-2xl mx-auto font-secondary mt-6 text-base md:text-base">
             Aprenda com especialistas de mercado e acadêmicos renomados nas melhores instituições do país.
           </p>
         </div>
@@ -174,7 +174,7 @@ export default function Faculty() {
                   {/* Text details */}
                   <div className="p-6 flex-1 flex flex-col justify-start">
                     <div className="min-h-[105px] sm:min-h-[110px] md:min-h-[120px] lg:min-h-[135px] xl:min-h-[125px] flex flex-col justify-start">
-                      <h3 className="text-lg md:text-xl xl:text-2xl font-bold text-[var(--color-brand-light)] mb-1 font-primary tracking-wide leading-tight group-hover:text-[var(--color-brand-primary)] transition-colors duration-300">
+                      <h3 className="text-base md:text-lg xl:text-xl font-bold text-[var(--color-brand-light)] mb-1 font-primary tracking-wide leading-tight group-hover:text-[var(--color-brand-primary)] transition-colors duration-300">
                         {member.name}
                       </h3>
                       <p className="text-xs md:text-[13px] text-[var(--color-brand-secondary)] font-bold uppercase tracking-wider leading-relaxed font-primary mt-1">

@@ -46,7 +46,7 @@ export default function StickyCTA({ onOpenModal, isWaitingList = false }: Sticky
         
         <div className="relative z-10 flex items-center gap-2 md:gap-3">
           <MessageCircle className="w-5 h-5 md:w-6 md:h-6 animate-pulse" />
-          <span className="font-primary font-extrabold uppercase tracking-wider text-sm sm:text-base md:text-lg">
+          <span className="font-primary font-extrabold uppercase tracking-wider text-sm sm:text-base md:text-base">
             {isWaitingList ? 'Quero me inscrever' : 'Matricule-se Agora'}
           </span>
         </div>

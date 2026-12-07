@@ -27,12 +27,12 @@ export default function CallToAction({ onOpenModal, isWaitingList = false }: Cal
           
 
 
-          <h2 className="text-3xl md:text-6xl font-bold mb-6 text-[var(--color-brand-light)] relative z-10 font-primary uppercase tracking-wide leading-tight">
+          <h2 className="text-2xl md:text-5xl font-bold mb-6 text-[var(--color-brand-light)] relative z-10 font-primary uppercase tracking-wide leading-tight">
             Pronto para dar o <br/>
             <span className="inline-block bg-brand-gradient text-[var(--color-brand-dark)] px-4 py-2 mt-3 shape-leaf transform -skew-x-6"><span className="inline-block transform skew-x-6">Próximo Passo?</span></span>
           </h2>
           
-          <p className="text-xl text-[var(--color-brand-light)]/70 mb-12 max-w-3xl mx-auto relative z-10 font-secondary mt-6">
+          <p className="text-lg text-[var(--color-brand-light)]/70 mb-12 max-w-3xl mx-auto relative z-10 font-secondary mt-6">
             {isWaitingList
               ? 'Entre na lista de espera para garantir prioridade na abertura de novas vagas da Pós GGSR e receber um desconto exclusivo.'
               : 'Junte-se à próxima turma e torne-se um especialista certificado apto para atuar em projetos de impacto em Georreferenciamento e Geoprocessamento.'}
@@ -42,7 +42,7 @@ export default function CallToAction({ onOpenModal, isWaitingList = false }: Cal
             <button 
               onClick={onOpenModal}
               aria-label={isWaitingList ? "Entrar na Lista de Espera" : "Inscreva-se agora na Pós-Graduação em Georreferenciamento via Plataforma de Pagamento"}
-              className="shape-leaf group relative inline-flex items-center justify-center gap-3 px-10 py-5 bg-brand-gradient text-[var(--color-brand-dark)] font-bold text-lg overflow-hidden transition-transform hover:scale-105 active:scale-95 w-full sm:w-auto shadow-[0_0_30px_rgba(39,102,140,0.4)] cursor-pointer"
+              className="shape-leaf group relative inline-flex items-center justify-center gap-3 px-10 py-5 bg-brand-gradient text-[var(--color-brand-dark)] font-bold text-base overflow-hidden transition-transform hover:scale-105 active:scale-95 w-full sm:w-auto shadow-[0_0_30px_rgba(39,102,140,0.4)] cursor-pointer"
             >
               <span className="relative z-10 flex items-center gap-2 uppercase tracking-wide font-primary">
                 {isWaitingList ? 'Quero me inscrever' : 'Inscreva-se Agora'}
@@ -56,7 +56,7 @@ export default function CallToAction({ onOpenModal, isWaitingList = false }: Cal
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Falar com um consultor via WhatsApp"
-              className="shape-leaf-inverse inline-flex items-center justify-center gap-2 px-10 py-5 bg-transparent border border-white/20 text-[var(--color-brand-light)] font-bold text-lg transition-all hover:bg-white/5 hover:border-[var(--color-brand-light)] w-full sm:w-auto uppercase tracking-wide font-primary"
+              className="shape-leaf-inverse inline-flex items-center justify-center gap-2 px-10 py-5 bg-transparent border border-white/20 text-[var(--color-brand-light)] font-bold text-base transition-all hover:bg-white/5 hover:border-[var(--color-brand-light)] w-full sm:w-auto uppercase tracking-wide font-primary"
             >
               Falar com um consultor
             </a>

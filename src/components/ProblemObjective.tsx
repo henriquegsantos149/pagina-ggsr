@@ -17,10 +17,10 @@ export default function ProblemObjective() {
               <AlertCircle className="w-5 h-5" />
               <span>O Desafio do Mercado</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold mb-8 font-primary uppercase leading-tight">
+            <h2 className="text-xl sm:text-2xl md:text-4xl font-bold mb-8 font-primary uppercase leading-tight">
               A lacuna técnica no <span className="text-brand-gradient-dark">Georreferenciamento</span>
             </h2>
-            <div className="space-y-6 text-lg text-[var(--color-brand-dark)]/85 font-secondary">
+            <div className="space-y-6 text-base text-[var(--color-brand-dark)]/85 font-secondary">
               <p>
                 O mercado de inspeção e demarcação de terras no Brasil vive uma contradição: alta demanda por serviços de precisão e escassez de profissionais que dominam a fundo as novas normas do INCRA e CONFEA.
               </p>
@@ -43,7 +43,7 @@ export default function ProblemObjective() {
               <div className="w-12 h-12 shape-leaf bg-brand-gradient flex items-center justify-center text-[var(--color-brand-dark)]">
                 <Target className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-bold font-primary uppercase tracking-wide">Nosso Objetivo</h3>
+              <h3 className="text-xl font-bold font-primary uppercase tracking-wide">Nosso Objetivo</h3>
             </div>
 
             <div className="space-y-8">

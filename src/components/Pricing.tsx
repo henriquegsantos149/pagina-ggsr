@@ -17,16 +17,16 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
   ];
 
   return (
-    <section id="investimento" className="relative py-16 md:py-24 bg-[var(--color-brand-light)] text-[var(--color-brand-dark)] overflow-hidden border-t border-slate-200/80">
+    <section id="investimento" className="relative py-16 md:py-24 bg-[var(--color-brand-dark)] text-[var(--color-brand-light)] overflow-hidden border-t border-white/10">
       {/* Background decorations */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-gradient opacity-[0.03] rounded-full blur-[120px] pointer-events-none"></div>
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-gradient opacity-[0.05] rounded-full blur-[120px] pointer-events-none"></div>
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-light)]">
             Investimento <span className="text-brand-gradient">Exclusivo</span>
           </h2>
-          <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto font-secondary">
+          <p className="text-[var(--color-brand-light)]/70 max-w-2xl mx-auto font-secondary">
             Invista na especialização que está abrindo portas no mercado de Geotecnologias.
           </p>
         </div>
@@ -40,7 +40,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
             transition={{ duration: 0.6 }}
             className="lg:col-span-7 flex flex-col justify-center"
           >
-            <h3 className="text-2xl font-bold mb-6 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
+            <h3 className="text-xl font-bold mb-6 font-primary uppercase tracking-wide text-[var(--color-brand-light)]">
               O que está incluso na sua matrícula:
             </h3>
             <ul className="space-y-4">
@@ -49,7 +49,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
                   <div className="mt-1 flex-shrink-0 w-5 h-5 rounded-full bg-[var(--color-brand-primary)]/10 flex items-center justify-center border border-[var(--color-brand-primary)]/30">
                     <Check className="w-3 h-3 text-[var(--color-brand-primary)]" />
                   </div>
-                  <span className="text-[var(--color-brand-dark)]/80 text-base font-secondary">{benefit}</span>
+                  <span className="text-[var(--color-brand-light)]/80 text-base font-secondary">{benefit}</span>
                 </li>
               ))}
             </ul>
@@ -63,7 +63,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
             transition={{ duration: 0.6 }}
             className="lg:col-span-5 flex flex-col"
           >
-            <div className="shape-leaf bg-white border border-slate-200/80 p-8 md:p-10 flex flex-col justify-between h-full relative overflow-hidden shadow-xl group hover:border-[var(--color-brand-primary)]/40 transition-all">
+            <div className="shape-leaf bg-white/5 backdrop-blur-sm border border-white/10 p-8 md:p-10 flex flex-col justify-between h-full relative overflow-hidden shadow-xl group hover:border-[var(--color-brand-primary)]/40 transition-all">
               <div className="absolute top-0 right-0 w-32 h-32 bg-brand-gradient opacity-[0.05] rounded-full blur-[50px] pointer-events-none"></div>
               
               <div>
@@ -73,20 +73,21 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
                   </span>
                 )}
                 
-                <h4 className="text-lg font-medium text-[var(--color-brand-dark)]/60 font-secondary uppercase tracking-widest mb-2">
+                <h4 className="text-base font-medium text-[var(--color-brand-light)]/60 font-secondary uppercase tracking-widest mb-2">
                   Condições Especiais
                 </h4>
                 
                 <div className="mb-6">
-                  <span className="text-2xl md:text-3xl font-bold font-primary text-[var(--color-brand-dark)]">18x de R$ 575,72</span>
-                  <span className="text-[var(--color-brand-dark)]/60 text-sm block mt-2 font-secondary">
+                  <span className="block mb-1 text-base font-bold font-primary text-white/80">18x de</span>
+                  <span className="text-4xl md:text-5xl font-black font-impact text-brand-gradient">R$ 575,72</span>
+                  <span className="text-[var(--color-brand-light)]/60 text-sm block mt-2 font-secondary">
                     à vista R$ 7.970,00
                   </span>
                 </div>
 
                 {!isWaitingList && (
-                  <div className="border-t border-slate-200/80 pt-6 mb-8">
-                    <p className="text-[var(--color-brand-dark)]/80 font-secondary text-sm leading-relaxed">
+                  <div className="border-t border-white/10 pt-6 mb-8">
+                    <p className="text-[var(--color-brand-light)]/80 font-secondary text-sm leading-relaxed">
                       Aproveite as condições facilitadas para garantir sua vaga na pós-graduação e iniciar imediatamente.
                     </p>
                   </div>

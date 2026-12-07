@@ -28,7 +28,7 @@ export default function TargetAudience() {
             <Users className="w-5 h-5" />
             <span>Perfil do Aluno</span>
           </div>
-          <h2 className="text-3xl md:text-5xl font-bold mb-8 font-primary uppercase leading-tight">
+          <h2 className="text-2xl md:text-4xl font-bold mb-8 font-primary uppercase leading-tight">
             Para quem é esta <span className="text-brand-gradient">Pós-Graduação?</span>
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
@@ -53,15 +53,15 @@ export default function TargetAudience() {
               <div className="w-12 h-12 shape-leaf bg-white/5 flex items-center justify-center text-[var(--color-brand-primary)]">
                 <GraduationCap className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-bold font-primary uppercase tracking-wide text-brand-gradient">Pré-requisitos</h3>
+              <h3 className="text-xl font-bold font-primary uppercase tracking-wide text-brand-gradient">Pré-requisitos</h3>
             </div>
 
-            <p className="text-lg text-[var(--color-brand-light)]/70 mb-8 font-secondary leading-relaxed">
+            <p className="text-base text-[var(--color-brand-light)]/70 mb-8 font-secondary leading-relaxed">
               Para ingressar nesta Pós-Graduação e obter a certificação de especialista, o único requisito obrigatório é:
             </p>
 
             <div className="bg-white/5 border border-white/10 p-6 shape-leaf border-l-4 border-l-[var(--color-brand-primary)]">
-              <p className="text-xl font-bold text-[var(--color-brand-light)] font-primary uppercase tracking-wide">
+              <p className="text-lg font-bold text-[var(--color-brand-light)] font-primary uppercase tracking-wide">
                 Diploma de Graduação
               </p>
               <p className="text-sm text-[var(--color-brand-light)]/50 mt-1 uppercase tracking-widest">

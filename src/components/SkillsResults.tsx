@@ -40,7 +40,7 @@ export default function SkillsResults() {
       <div className="max-w-7xl mx-auto px-6">
 
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide">
             Habilidades e <span className="text-brand-gradient">Resultados Esperados</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto">Desenvolva as competências mais valorizadas pelo mercado de geotecnologias.</p>
@@ -59,7 +59,7 @@ export default function SkillsResults() {
               <div className="w-12 h-12 shape-leaf bg-slate-100 flex items-center justify-center mb-6 group-hover:bg-brand-gradient group-hover:text-[var(--color-brand-dark)] transition-all">
                 <skill.icon className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-bold mb-3 font-primary uppercase tracking-wide group-hover:text-[var(--color-brand-primary)] transition-colors">
+              <h3 className="text-lg font-bold mb-3 font-primary uppercase tracking-wide group-hover:text-[var(--color-brand-primary)] transition-colors">
                 {skill.title}
               </h3>
               <p className="text-[var(--color-brand-dark)]/70 font-secondary leading-relaxed">

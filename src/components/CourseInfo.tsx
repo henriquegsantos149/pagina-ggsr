@@ -20,7 +20,7 @@ export default function CourseInfo() {
       <div className="max-w-7xl mx-auto px-6">
 
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide">
             Sobre o <span className="text-brand-gradient">Curso</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto">Tudo que você precisa saber sobre a estrutura técnica e operacional da Pós-Graduação.</p>
@@ -39,8 +39,8 @@ export default function CourseInfo() {
             <div className="w-14 h-14 shape-leaf bg-slate-100 flex items-center justify-center mb-6 border border-slate-200 group-hover:border-[var(--color-brand-primary)]/50 transition-colors">
               <Clock className="w-7 h-7 text-[var(--color-brand-primary)]" />
             </div>
-            <h3 className="text-lg font-semibold text-[var(--color-brand-dark)] mb-2 font-primary uppercase">Duração</h3>
-            <p className="text-4xl font-impact tracking-wider text-brand-gradient">12 meses</p>
+            <h3 className="text-base font-semibold text-[var(--color-brand-dark)] mb-2 font-primary uppercase">Duração</h3>
+            <p className="text-3xl font-impact tracking-wider text-brand-gradient">12 meses</p>
           </motion.div>
 
           {/* Card 2 */}
@@ -49,8 +49,8 @@ export default function CourseInfo() {
             <div className="w-14 h-14 shape-leaf bg-slate-100 flex items-center justify-center mb-6 border border-slate-200 group-hover:border-[var(--color-brand-secondary)]/50 transition-colors">
               <BookOpen className="w-7 h-7 text-[var(--color-brand-secondary)]" />
             </div>
-            <h3 className="text-lg font-semibold text-[var(--color-brand-dark)] mb-2 font-primary uppercase">Carga Horária</h3>
-            <p className="text-4xl font-impact tracking-wider text-brand-gradient">440h</p>
+            <h3 className="text-base font-semibold text-[var(--color-brand-dark)] mb-2 font-primary uppercase">Carga Horária</h3>
+            <p className="text-3xl font-impact tracking-wider text-brand-gradient">440h</p>
           </motion.div>
 
           {/* Card 3 */}
@@ -59,8 +59,8 @@ export default function CourseInfo() {
             <div className="w-14 h-14 shape-leaf bg-slate-100 flex items-center justify-center mb-6 border border-slate-200 group-hover:border-[var(--color-brand-primary)]/50 transition-colors">
               <MonitorPlay className="w-7 h-7 text-[var(--color-brand-primary)]" />
             </div>
-            <h3 className="text-lg font-semibold text-[var(--color-brand-dark)] mb-2 font-primary uppercase">Modalidade</h3>
-            <p className="text-2xl font-impact tracking-wider text-brand-gradient leading-tight">100% EAD<br /><span className="text-sm font-secondary tracking-normal text-[var(--color-brand-dark)]/70 uppercase">Aulas Gravadas</span></p>
+            <h3 className="text-base font-semibold text-[var(--color-brand-dark)] mb-2 font-primary uppercase">Modalidade</h3>
+            <p className="text-xl font-impact tracking-wider text-brand-gradient leading-tight">100% EAD<br /><span className="text-sm font-secondary tracking-normal text-[var(--color-brand-dark)]/70 uppercase">Aulas Gravadas</span></p>
           </motion.div>
 
           {/* Card 4 */}
@@ -78,7 +78,7 @@ export default function CourseInfo() {
               loading="lazy"
               className="h-20 w-auto object-contain mb-3 group-hover:scale-105 transition-transform"
             />
-            <h3 className="text-lg font-bold text-[var(--color-brand-primary)] uppercase tracking-wider">Nota 5 no MEC</h3>
+            <h3 className="text-base font-bold text-[var(--color-brand-primary)] uppercase tracking-wider">Nota 5 no MEC</h3>
           </motion.a>
         </motion.div>
 
@@ -99,8 +99,8 @@ export default function CourseInfo() {
               <Award className="w-10 h-10 text-[var(--color-brand-secondary)]" />
             </div>
             <div className="relative z-10 text-[var(--color-brand-dark)]">
-              <h3 className="text-2xl font-bold mb-2 font-primary uppercase tracking-wide">Chancela Anhanguera</h3>
-              <p className="text-[var(--color-brand-dark)]/70 text-lg">Mais de 25 anos de tradição em ensino superior, com mais de 360 cursos com conceito positivo no MEC. Um diploma de peso para sua carreira.</p>
+              <h3 className="text-xl font-bold mb-2 font-primary uppercase tracking-wide">Chancela Anhanguera</h3>
+              <p className="text-[var(--color-brand-dark)]/70 text-base">Mais de 25 anos de tradição em ensino superior, com mais de 360 cursos com conceito positivo no MEC. Um diploma de peso para sua carreira.</p>
             </div>
           </motion.div>
 
@@ -112,7 +112,7 @@ export default function CourseInfo() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="md:col-span-1 shape-leaf flex flex-col justify-center items-center bg-white border border-slate-200/80 shadow-md p-8 relative overflow-hidden gap-6"
           >
-            <h3 className="text-xl font-bold text-[var(--color-brand-dark)] font-primary uppercase tracking-wide text-center">Nossos parceiros</h3>
+            <h3 className="text-lg font-bold text-[var(--color-brand-dark)] font-primary uppercase tracking-wide text-center">Nossos parceiros</h3>
             <div className="flex items-center justify-center gap-6">
               {/* CREA */}
               <div className="flex flex-col items-center gap-2">

@@ -70,7 +70,7 @@ export default function Curriculum() {
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide">
+          <h2 className="text-2xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide">
             Conteúdo <span className="inline-block bg-brand-gradient text-[var(--color-brand-dark)] px-3 py-1 mt-2 mb-1 shape-leaf transform -skew-x-6"><span className="inline-block transform skew-x-6">Programático</span></span>
           </h2>
           <p className="text-[var(--color-brand-light)]/70 max-w-2xl mx-auto font-secondary">11 módulos desenhados para conectar a teoria à prática, com foco absoluto no que o mercado exige.</p>
@@ -89,10 +89,10 @@ export default function Curriculum() {
                   className="w-full px-4 py-4 md:px-8 md:py-6 flex items-center justify-between text-left group gap-3"
                 >
                   <div className="flex items-center gap-3 md:gap-6 flex-1 min-w-0">
-                    <div className={`w-10 h-10 md:w-12 md:h-12 shape-leaf flex items-center justify-center font-bold font-impact text-sm md:text-xl shrink-0 transition-all duration-300 ${isOpen ? 'bg-brand-gradient text-[var(--color-brand-dark)] shadow-[0_0_15px_rgba(88,174,105,0.4)]' : 'bg-white/5 text-[var(--color-brand-light)]/40 group-hover:bg-white/10'}`}>
+                    <div className={`w-10 h-10 md:w-12 md:h-12 shape-leaf flex items-center justify-center font-bold font-impact text-sm md:text-lg shrink-0 transition-all duration-300 ${isOpen ? 'bg-brand-gradient text-[var(--color-brand-dark)] shadow-[0_0_15px_rgba(88,174,105,0.4)]' : 'bg-white/5 text-[var(--color-brand-light)]/40 group-hover:bg-white/10'}`}>
                       {(index + 1).toString().padStart(2, '0')}
                     </div>
-                    <h3 className={`text-sm sm:text-base md:text-xl font-bold font-primary uppercase tracking-wide transition-colors duration-300 flex-1 ${isOpen ? 'text-[var(--color-brand-secondary)]' : 'text-[var(--color-brand-light)]'}`}>
+                    <h3 className={`text-sm sm:text-base md:text-lg font-bold font-primary uppercase tracking-wide transition-colors duration-300 flex-1 ${isOpen ? 'text-[var(--color-brand-secondary)]' : 'text-[var(--color-brand-light)]'}`}>
                       {mod.title}
                     </h3>
                   </div>

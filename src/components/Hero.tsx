@@ -66,7 +66,7 @@ export default function Hero({ onOpenModal, isWaitingList = false }: HeroProps) 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-3xl sm:text-4xl md:text-7xl font-bold tracking-tight mb-6 max-w-5xl uppercase leading-tight font-primary"
+          className="text-2xl sm:text-3xl md:text-5xl font-bold tracking-tight mb-6 max-w-5xl uppercase leading-tight font-primary"
         >
           Pós-Graduação em <br className="md:block" />
           <span className="inline-block bg-brand-gradient text-[var(--color-brand-dark)] px-3 py-1 md:px-4 md:py-1 mt-2 mb-1 shape-leaf transform -skew-x-6">
@@ -80,7 +80,7 @@ export default function Hero({ onOpenModal, isWaitingList = false }: HeroProps) 
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-lg md:text-xl text-[var(--color-brand-light)]/70 mb-8 md:mb-10 max-w-2xl leading-relaxed font-secondary"
+          className="text-base md:text-lg text-[var(--color-brand-light)]/70 mb-8 md:mb-10 max-w-2xl leading-relaxed font-secondary"
         >
           Capacite-se com habilidades técnicas e conhecimento legal para a prestação de serviços em Geotecnologias. Elaborada com base na Decisão Normativa 116 do CONFEA.
         </motion.p>
@@ -94,7 +94,7 @@ export default function Hero({ onOpenModal, isWaitingList = false }: HeroProps) 
           <button 
             onClick={onOpenModal}
             aria-label={isWaitingList ? "Entrar na Lista de Espera da Pós-Graduação em Georreferenciamento" : "Inscreva-se agora na Pós-Graduação em Georreferenciamento, Geoprocessamento e Sensoriamento Remoto"} 
-            className="shape-leaf group relative inline-flex items-center justify-center gap-3 px-10 py-5 bg-brand-gradient text-[var(--color-brand-dark)] font-bold text-lg overflow-hidden transition-transform hover:scale-105 active:scale-95 shadow-[0_0_20px_var(--color-brand-green2)]/30 cursor-pointer"
+            className="shape-leaf group relative inline-flex items-center justify-center gap-3 px-10 py-5 bg-brand-gradient text-[var(--color-brand-dark)] font-bold text-base overflow-hidden transition-transform hover:scale-105 active:scale-95 shadow-[0_0_20px_var(--color-brand-green2)]/30 cursor-pointer"
           >
             <span className="relative z-10 transition-colors uppercase tracking-wider font-primary">
               {isWaitingList ? 'Quero me inscrever' : 'Inscreva-se Agora'}

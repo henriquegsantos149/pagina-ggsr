@@ -1,3 +1,4 @@
+import Pricing from '../components/Pricing';
 import WaitingListStartOptions from '../components/WaitingListStartOptions';
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -412,7 +413,7 @@ export default function ListaDeEsperaLp2() {
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.97 }}
             onClick={openModal}
-            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-lg uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] hover:shadow-[0_0_45px_rgba(250,204,21,0.8)] transition-all cursor-pointer flex items-center justify-center animate-pulse text-balance"
+            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-base uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] hover:shadow-[0_0_45px_rgba(250,204,21,0.8)] transition-all cursor-pointer flex items-center justify-center animate-pulse text-balance"
           >
             <span>QUERO GARANTIR A MELHOR&nbsp;OFERTA</span>
           </motion.button>
@@ -422,7 +423,7 @@ export default function ListaDeEsperaLp2() {
       {/* 2. INFORMAÇÕES SOBRE A PÓS-GRADUAÇÃO GGSR */}
       <section className="py-16 px-4 md:px-8 max-w-5xl mx-auto">
         <div className="rounded-2xl p-4 md:p-8 bg-gradient-to-r from-[#24b8bc]/20 via-[#009fce]/20 to-[#005a92]/20 border border-[#24b8bc]/30 mb-10 text-center shadow-lg">
-          <h2 className="text-2xl md:text-4xl font-extrabold uppercase tracking-tight text-white text-balance">
+          <h2 className="text-xl md:text-3xl font-extrabold uppercase tracking-tight text-white text-balance">
             Veja as informações sobre a Pós-Graduação&nbsp;GGSR
           </h2>
         </div>
@@ -442,7 +443,7 @@ export default function ListaDeEsperaLp2() {
                 <div className="p-2.5 rounded-lg bg-gradient-to-br from-amber-400 to-yellow-500 text-black shrink-0 mt-0.5 shadow-md">
                   <Icon className="w-5 h-5" />
                 </div>
-                <p className="text-base md:text-lg font-medium text-white/90 pt-1 leading-relaxed">
+                <p className="text-base md:text-base font-medium text-white/90 pt-1 leading-relaxed">
                   {item.text}
                 </p>
               </motion.div>
@@ -454,7 +455,7 @@ export default function ListaDeEsperaLp2() {
       {/* 3. DISCIPLINAS */}
       <section className="py-16 px-4 md:px-8 max-w-5xl mx-auto">
         <div className="rounded-2xl p-4 md:p-8 bg-gradient-to-r from-[#24b8bc]/20 via-[#009fce]/20 to-[#005a92]/20 border border-[#24b8bc]/30 mb-10 text-center shadow-lg">
-          <h2 className="text-2xl md:text-4xl font-extrabold uppercase tracking-tight text-white">
+          <h2 className="text-xl md:text-3xl font-extrabold uppercase tracking-tight text-white">
             Disciplinas
           </h2>
         </div>
@@ -484,7 +485,7 @@ export default function ListaDeEsperaLp2() {
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.97 }}
             onClick={openModal}
-            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-lg uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] hover:shadow-[0_0_45px_rgba(250,204,21,0.8)] transition-all cursor-pointer text-balance"
+            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-base uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] hover:shadow-[0_0_45px_rgba(250,204,21,0.8)] transition-all cursor-pointer text-balance"
           >
             <span>REALIZAR MATRÍCULA&nbsp;AGORA</span>
           </motion.button>
@@ -495,7 +496,7 @@ export default function ListaDeEsperaLp2() {
       <div className="w-full overflow-hidden bg-gradient-to-r from-[#24b8bc] via-[#009fce] to-[#005a92] py-4 md:py-6 shadow-inner my-10 whitespace-nowrap">
         <div className="flex whitespace-nowrap animate-[marquee_25s_linear_infinite] w-max">
           {[...Array(6)].map((_, i) => (
-            <div key={i} className="flex items-center gap-8 md:gap-14 mx-4 md:mx-6 text-black font-extrabold text-xl md:text-3xl tracking-widest uppercase whitespace-nowrap shrink-0">
+            <div key={i} className="flex items-center gap-8 md:gap-14 mx-4 md:mx-6 text-black font-extrabold text-lg md:text-2xl tracking-widest uppercase whitespace-nowrap shrink-0">
               <span className="whitespace-nowrap">GEORREFERENCIAMENTO</span>
               <span className="opacity-40 whitespace-nowrap">•</span>
               <span className="whitespace-nowrap">GGSR</span>
@@ -516,10 +517,10 @@ export default function ListaDeEsperaLp2() {
       {/* 5. CONHEÇA OS SEUS MENTORES */}
       <section className="py-16 px-4 md:px-8 max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-extrabold uppercase tracking-tight text-white mb-4 text-balance">
+          <h2 className="text-2xl md:text-4xl font-extrabold uppercase tracking-tight text-white mb-4 text-balance">
             Conheça os seus mentores
           </h2>
-          <p className="text-[#F2F2F2]/60 text-base md:text-lg max-w-2xl mx-auto text-pretty">
+          <p className="text-[#F2F2F2]/60 text-base md:text-base max-w-2xl mx-auto text-pretty">
             Aprenda diretamente com especialistas renomados, com vasta vivência de mercado e rigor acadêmico.
           </p>
         </div>
@@ -570,7 +571,7 @@ export default function ListaDeEsperaLp2() {
                   </div>
                   <div className="p-6 flex-1 flex flex-col justify-between">
                     <div>
-                      <h3 className="text-xl font-bold text-white mb-1 group-hover:text-[#24b8bc] transition-colors text-balance">
+                      <h3 className="text-lg font-bold text-white mb-1 group-hover:text-[#24b8bc] transition-colors text-balance">
                         {mentor.name}
                       </h3>
                       <p className="text-xs font-semibold text-[#3BA2D9] uppercase tracking-wider mb-4">
@@ -621,7 +622,7 @@ export default function ListaDeEsperaLp2() {
       {/* 6. DEPOIMENTOS AMBIENTAL PRO */}
       <section className="py-16 px-4 md:px-8 max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <h3 className="text-2xl md:text-4xl font-extrabold uppercase tracking-tight text-white mb-3 text-balance">
+          <h3 className="text-xl md:text-3xl font-extrabold uppercase tracking-tight text-white mb-3 text-balance">
             O QUE OS ALUNOS ESTÃO FALANDO DA AMBIENTAL&nbsp;PRO
           </h3>
           <p className="text-[#F2F2F2]/60 text-sm md:text-base text-pretty">
@@ -649,7 +650,7 @@ export default function ListaDeEsperaLp2() {
                       loading="lazy"
                     />
                     <div>
-                      <h4 className="font-bold text-white text-base md:text-lg text-balance">{item.name}</h4>
+                      <h4 className="font-bold text-white text-base md:text-base text-balance">{item.name}</h4>
                       <div className="flex text-amber-400 text-xs">★★★★★</div>
                     </div>
                   </div>
@@ -693,10 +694,12 @@ export default function ListaDeEsperaLp2() {
         </div>
       </section>
 
+      <Pricing onOpenModal={openModal} isWaitingList />
+
       {/* 7. DEPOIMENTOS ESPECÍFICOS DA PÓS GGSR */}
       <section className="py-16 px-4 md:px-8 max-w-6xl mx-auto">
         <div className="text-center mb-12">
-          <h3 className="text-2xl md:text-4xl font-extrabold uppercase tracking-tight text-white mb-3 text-balance">
+          <h3 className="text-xl md:text-3xl font-extrabold uppercase tracking-tight text-white mb-3 text-balance">
             O QUE OS ALUNOS ESTÃO FALANDO DA PÓS&nbsp;GGSR
           </h3>
           <p className="text-[#F2F2F2]/60 text-sm md:text-base text-pretty">
@@ -748,7 +751,7 @@ export default function ListaDeEsperaLp2() {
                         loading="lazy"
                       />
                       <div>
-                        <h4 className="font-bold text-white text-lg text-balance">{item.name}</h4>
+                        <h4 className="font-bold text-white text-base text-balance">{item.name}</h4>
                         <p className="text-xs font-semibold text-[#3BA2D9] uppercase tracking-wider">{item.role}</p>
                         <div className="flex text-amber-400 text-xs mt-1">★★★★★</div>
                       </div>
@@ -798,7 +801,7 @@ export default function ListaDeEsperaLp2() {
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.97 }}
             onClick={openModal}
-            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-lg uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] hover:shadow-[0_0_45px_rgba(250,204,21,0.8)] transition-all cursor-pointer text-balance"
+            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-base uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] hover:shadow-[0_0_45px_rgba(250,204,21,0.8)] transition-all cursor-pointer text-balance"
           >
             <span>QUERO REALIZAR MINHA MATRÍCULA</span>
           </motion.button>
@@ -809,7 +812,7 @@ export default function ListaDeEsperaLp2() {
       <div className="w-full overflow-hidden bg-gradient-to-r from-[#24b8bc] via-[#009fce] to-[#005a92] py-4 md:py-6 shadow-inner my-10 whitespace-nowrap">
         <div className="flex whitespace-nowrap animate-[marquee_25s_linear_infinite] w-max">
           {[...Array(6)].map((_, i) => (
-            <div key={i} className="flex items-center gap-8 md:gap-14 mx-4 md:mx-6 text-black font-extrabold text-xl md:text-3xl tracking-widest uppercase whitespace-nowrap shrink-0">
+            <div key={i} className="flex items-center gap-8 md:gap-14 mx-4 md:mx-6 text-black font-extrabold text-lg md:text-2xl tracking-widest uppercase whitespace-nowrap shrink-0">
               <span className="whitespace-nowrap">GEORREFERENCIAMENTO</span>
               <span className="opacity-40 whitespace-nowrap">•</span>
               <span className="whitespace-nowrap">GGSR</span>
@@ -839,10 +842,10 @@ export default function ListaDeEsperaLp2() {
             />
           </div>
           <div className="w-full md:w-1/2 space-y-6 text-center md:text-left">
-            <h2 className="text-3xl md:text-4xl font-extrabold uppercase text-white tracking-tight text-balance">
+            <h2 className="text-2xl md:text-3xl font-extrabold uppercase text-white tracking-tight text-balance">
               Diploma certificado pelo&nbsp;MEC
             </h2>
-            <p className="text-[#F2F2F2]/80 text-base md:text-lg leading-relaxed text-pretty">
+            <p className="text-[#F2F2F2]/80 text-base md:text-base leading-relaxed text-pretty">
               Ao concluir a Pós-Graduação, você receberá o diploma de <strong>Especialista em Georreferenciamento, Geoprocessamento e Sensoriamento Remoto</strong>, reconhecido oficialmente pelo Ministério da Educação&nbsp;(MEC).
             </p>
             <div className="pt-2 flex justify-center md:justify-start">
@@ -874,7 +877,7 @@ export default function ListaDeEsperaLp2() {
       <section className="py-16 px-4 md:px-8 max-w-5xl mx-auto">
         <div className="bg-[#0e131f] border border-white/10 rounded-3xl p-8 md:p-12 shadow-2xl flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
           <div className="w-full md:w-1/2 space-y-5 text-center md:text-left">
-            <h2 className="text-3xl md:text-4xl font-extrabold uppercase text-white tracking-tight text-balance">
+            <h2 className="text-2xl md:text-3xl font-extrabold uppercase text-white tracking-tight text-balance">
               Registro Oficial no&nbsp;CREA
             </h2>
             <div className="text-[#F2F2F2]/80 text-sm md:text-base leading-relaxed space-y-3 text-pretty">
@@ -936,10 +939,10 @@ export default function ListaDeEsperaLp2() {
             />
           </div>
           <div className="w-full md:w-1/2 space-y-6 text-center md:text-left">
-            <h2 className="text-3xl md:text-4xl font-extrabold uppercase text-white tracking-tight text-balance">
+            <h2 className="text-2xl md:text-3xl font-extrabold uppercase text-white tracking-tight text-balance">
               Tenha um diploma de peso no seu currículo
             </h2>
-            <p className="text-[#F2F2F2]/80 text-base md:text-lg leading-relaxed text-pretty">
+            <p className="text-[#F2F2F2]/80 text-base md:text-base leading-relaxed text-pretty">
               Esta pós-graduação é certificada pela <strong>Anhanguera</strong>, instituição com <strong>conceito máximo (nota 5) no MEC</strong>, assegurando excelência acadêmica e reconhecimento em todo o território nacional.
             </p>
             <div>
@@ -960,7 +963,7 @@ export default function ListaDeEsperaLp2() {
       <div className="w-full overflow-hidden bg-gradient-to-r from-[#24b8bc] via-[#009fce] to-[#005a92] py-4 md:py-6 shadow-inner my-10 whitespace-nowrap">
         <div className="flex whitespace-nowrap animate-[marquee_25s_linear_infinite] w-max">
           {[...Array(6)].map((_, i) => (
-            <div key={i} className="flex items-center gap-8 md:gap-14 mx-4 md:mx-6 text-black font-extrabold text-xl md:text-3xl tracking-widest uppercase whitespace-nowrap shrink-0">
+            <div key={i} className="flex items-center gap-8 md:gap-14 mx-4 md:mx-6 text-black font-extrabold text-lg md:text-2xl tracking-widest uppercase whitespace-nowrap shrink-0">
               <span className="whitespace-nowrap">GEORREFERENCIAMENTO</span>
               <span className="opacity-40 whitespace-nowrap">•</span>
               <span className="whitespace-nowrap">GGSR</span>
@@ -991,7 +994,7 @@ export default function ListaDeEsperaLp2() {
             />
           </div>
           <div className="w-full md:w-2/3 text-center md:text-left space-y-3">
-            <h3 className="text-2xl font-bold text-white uppercase text-balance">Instituição de Ensino Ambiental Pro</h3>
+            <h3 className="text-xl font-bold text-white uppercase text-balance">Instituição de Ensino Ambiental Pro</h3>
             <p className="text-sm text-[#F2F2F2]/75 leading-relaxed text-pretty">
               Fundada em 2019, a Ambiental Pro é uma instituição de ensino especializada na capacitação tecnológica de profissionais da área ambiental. Nossa missão é preparar os profissionais para os desafios do setor ambiental, proporcionando segurança, confiança e habilidades técnicas de ponta. Através de nossos cursos, focamos no uso das Geotecnologias, análise de dados e programação, capacitando os alunos para aplicarem essas ferramentas de maneira estratégica e inovadora.
             </p>
@@ -1009,7 +1012,7 @@ export default function ListaDeEsperaLp2() {
             />
           </div>
           <div className="w-full md:w-2/3 text-center md:text-left space-y-3">
-            <h3 className="text-2xl font-bold text-white uppercase text-balance">Instituição de Ensino Anhanguera</h3>
+            <h3 className="text-xl font-bold text-white uppercase text-balance">Instituição de Ensino Anhanguera</h3>
             <p className="text-sm text-[#F2F2F2]/75 leading-relaxed text-pretty">
               Com mais de 50 anos de história, a Anhanguera é uma das maiores instituições de ensino superior do Brasil, oferecendo cursos de graduação, pós-graduação e extensão em diversas áreas do conhecimento. Com mais de 15 mil profissionais, entre especialistas, mestres e doutores, a instituição se destaca pelo seu compromisso com a educação de qualidade, impactando positivamente a formação de milhares de alunos em todo o país.
             </p>
@@ -1021,7 +1024,7 @@ export default function ListaDeEsperaLp2() {
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.97 }}
             onClick={openModal}
-            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-lg uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] cursor-pointer text-balance"
+            className="w-full max-w-md py-5 px-8 rounded-xl font-black text-base md:text-base uppercase tracking-wider text-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:via-yellow-300 hover:to-amber-400 shadow-[0_0_30px_rgba(250,204,21,0.5)] cursor-pointer text-balance"
           >
             <span>REALIZAR MATRÍCULA</span>
           </motion.button>

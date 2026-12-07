@@ -40,7 +40,7 @@ export default function PracticalApplications() {
         
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div className="max-w-2xl">
-            <h2 className="text-3xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide">
+            <h2 className="text-2xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide">
               Aplicações <span className="text-brand-gradient">Práticas</span>
             </h2>
             <p className="text-[var(--color-brand-light)]/70">Onde e como você poderá aplicar seu conhecimento no dia a dia profissional.</p>
@@ -71,7 +71,7 @@ export default function PracticalApplications() {
 
               {/* Content */}
               <div className="p-6 md:p-8">
-                <h3 className="text-xl font-bold mb-3 font-primary uppercase tracking-wider group-hover:text-[var(--color-brand-secondary)] transition-colors">
+                <h3 className="text-lg font-bold mb-3 font-primary uppercase tracking-wider group-hover:text-[var(--color-brand-secondary)] transition-colors">
                   {app.title}
                 </h3>
                 <p className="text-[var(--color-brand-light)]/60 font-secondary text-sm leading-relaxed">
