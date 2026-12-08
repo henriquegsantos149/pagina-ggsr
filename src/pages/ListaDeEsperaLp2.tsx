@@ -1127,7 +1127,7 @@ export default function ListaDeEsperaLp2() {
                   <h3 className="text-2xl md:text-3xl font-bold text-white uppercase tracking-tight font-primary">
                     Inscrição Confirmada!
                   </h3>
-                  <WaitingListStartOptions />
+                  <WaitingListStartOptions onClose={closeModal} />
                 </div>
               ) : (
                 <div>
