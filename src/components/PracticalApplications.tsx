@@ -29,7 +29,7 @@ const apps = [
   {
     image: "app-consultoria.webp",
     title: "Consultoria Autônoma",
-    desc: "Liberdade para gerir seus próprios projetos e emitir laudos certificados pelo CREA."
+    desc: "Liberdade para gerir seus próprios projetos e emitir laudos com ART registrada no CREA."
   }
 ];
 

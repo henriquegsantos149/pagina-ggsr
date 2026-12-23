@@ -8,7 +8,7 @@ interface PricingProps {
 
 export default function Pricing({ onOpenModal, isWaitingList = false }: PricingProps) {
   const benefits = [
-    "Diploma de Pós-Graduação com chancela Anhanguera (Nota 5 no MEC)",
+    "Diploma de Pós-Graduação com chancela Anhanguera (nota 5 no MEC em EaD)",
     "Programa completo de 12 meses com 440 horas de carga horária",
     "Aulas 100% EAD gravadas para assistir no seu próprio ritmo",
     "Elaborada com base na Decisão Normativa 116 do CONFEA",

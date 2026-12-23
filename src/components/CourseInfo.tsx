@@ -78,7 +78,7 @@ export default function CourseInfo() {
               loading="lazy"
               className="h-20 w-auto object-contain mb-3 group-hover:scale-105 transition-transform"
             />
-            <h3 className="text-base font-bold text-[var(--color-brand-primary)] uppercase tracking-wider">Nota 5 no MEC</h3>
+            <h3 className="text-base font-bold text-[var(--color-brand-primary)] uppercase tracking-wider">Anhanguera: nota 5 no MEC em EaD</h3>
           </motion.a>
         </motion.div>
 
@@ -122,7 +122,7 @@ export default function CourseInfo() {
                   loading="lazy"
                   className="h-12 md:h-14 lg:h-16 w-auto object-contain"
                 />
-                <span className="text-[10px] sm:text-xs text-[var(--color-brand-dark)]/60 uppercase tracking-wider">CREA/CONFEA</span>
+                <span className="text-[10px] sm:text-xs text-[var(--color-brand-dark)]/60 uppercase tracking-wider">Cadastrada no CREA-RJ</span>
               </div>
               <div className="w-px h-16 bg-slate-200" />
               {/* Anhanguera */}

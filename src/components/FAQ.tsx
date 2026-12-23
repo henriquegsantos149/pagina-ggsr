@@ -1,15 +1,14 @@
-import { motion, AnimatePresence } from 'framer-motion';
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
     q: "A Pós-Graduação é reconhecida pelo MEC?",
-    a: "Sim. O curso é 100% regulamentado e o diploma é emitido pela Anhanguera, instituição de alta credibilidade."
+    a: "Sim, o certificado é válido em todo o país. Ele é emitido pelo Centro Universitário Anhanguera Pitágoras Unopar de Niterói, instituição credenciada pelo MEC e com nota 5 em educação a distância (CI-EaD, 2019). Como toda pós-graduação lato sensu, o curso não passa por reconhecimento individual: o que o MEC avalia é a instituição que certifica."
   },
   {
     q: "O curso dá direito ao registro no CREA e extensões de atribuição?",
-    a: "Sim. O conteúdo foi elaborado com base na Decisão Normativa 116 do CONFEA, permitindo que profissionais habilitados solicitem a extensão de atribuição para georreferenciamento de imóveis rurais."
+    a: "A pós permite pedir a extensão de atribuição, mas quem decide é o CREA. O curso é cadastrado no CREA-RJ e foi elaborado com base na Decisão Normativa 116/2021 do CONFEA, que trata do georreferenciamento de imóveis rurais. O pedido é feito por quem já tem registro no CREA, e a câmara especializada analisa a formação de cada profissional. A pós, sozinha, não gera registro no conselho."
   },
   {
     q: "Como funcionam as aulas e o acesso à plataforma?",
@@ -45,6 +44,7 @@ export default function FAQ() {
             return (
               <div key={index} className="shape-leaf bg-white border border-slate-200/80 overflow-hidden transition-all duration-300 hover:border-slate-300 hover:shadow-sm">
                 <button
+                  aria-expanded={isOpen}
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="w-full px-8 py-6 flex items-center justify-between gap-4 text-left"
                 >
@@ -53,20 +53,14 @@ export default function FAQ() {
                   </span>
                   <ChevronDown className={`w-5 h-5 shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180 text-[var(--color-brand-primary)]' : 'text-[var(--color-brand-dark)]/40'}`} />
                 </button>
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3 }}
-                    >
-                      <div className="px-8 pb-8 text-[var(--color-brand-dark)]/70 font-secondary leading-relaxed border-t border-slate-100 pt-4">
-                        {faq.a}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                {/* Always rendered: crawlers and AI bots read the answer without a click */}
+                <div className={`grid transition-all duration-300 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
+                  <div className="overflow-hidden">
+                  <div className="px-8 pb-8 text-[var(--color-brand-dark)]/70 font-secondary leading-relaxed border-t border-slate-100 pt-4">
+                    {faq.a}
+                  </div>
+                  </div>
+                </div>
               </div>
             );
           })}
